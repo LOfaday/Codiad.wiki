@@ -8,6 +8,6 @@ Hours later and I still cannot upload the f***ing data. Tried commit, push, smas
 
 To cut a long story short, https://stackoverflow.com/questions/999907/git-push-says-everything-up-to-date-even-though-i-have-local-changes kinda describes my problem. 
 
-So if there is a hero git out there that would care to enlighten me, without resorting to gobbledegook, but actually giving me no more than 2 CLI's to do this, I will follow your instructions and be very grateful. 
+So if there is a master git out there that would care to enlighten me, without resorting to gobbledegook, but actually giving me no more than 2 command lines to upload my folder, I will follow your instructions and be very grateful. 
 
-Otherwise the original goddammed wiki and stay as it is.
+Otherwise the original goddammed wiki can stay as it is.
